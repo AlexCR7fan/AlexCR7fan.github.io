@@ -1,0 +1,136 @@
+/* ==========================================================================
+   BondLab Design Tokens
+   Light Mode: "Archival Lab Paper" (#F6F4EF cotton-rag + subtle dot/mm grid)
+   Dark Mode:  "Darkroom Bench"     (#0E1318 charcoal-slate + subtle noise)
+   ========================================================================== */
+
+:root {
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+
+  --transition-fast: 140ms ease;
+  --transition-med: 220ms ease;
+}
+
+/* Light Mode — Archival Lab Paper */
+[data-theme='light'] {
+  color-scheme: light;
+  --bg-page: #F6F4EF;
+  --bg-surface: #FCFBFA;
+  --bg-surface-alt: #EFECE5;
+  --bg-elevated: #FFFFFF;
+  --bg-chip: rgba(255, 255, 255, 0.78);
+  --bg-drawer-backdrop: rgba(28, 32, 36, 0.34);
+
+  --border-rule: #D8D3C8;
+  --border-strong: #B9B2A3;
+  --border-micro: rgba(255, 255, 255, 0.9);
+  --chip-border: rgba(145, 138, 124, 0.36);
+
+  --ink-primary: #1C2024;
+  --ink-secondary: #4B5158;
+  --ink-muted: #6C737B;
+  --ink-etched: #7A7467;
+
+  /* Semantic accents — restrained archival ink hues */
+  --accent-bond: #0B7A75;
+  --accent-bond-soft: rgba(11, 122, 117, 0.1);
+  --accent-bond-glow: transparent;
+  --accent-ionic: #1D5E96;
+  --accent-ionic-soft: rgba(29, 94, 150, 0.1);
+  --accent-covalent: #0B7A75;
+  --accent-covalent-soft: rgba(11, 122, 117, 0.1);
+  --accent-metallic: #7C6324;
+  --accent-metallic-soft: rgba(124, 99, 36, 0.11);
+  --accent-acidbase: #5E4392;
+  --accent-acidbase-soft: rgba(94, 67, 146, 0.1);
+  --accent-redox: #B54D14;
+  --accent-redox-soft: rgba(181, 77, 20, 0.1);
+  --accent-ppt: #485B6E;
+  --accent-ppt-soft: rgba(72, 91, 110, 0.1);
+  --accent-inert: #697077;
+  --accent-inert-soft: rgba(105, 112, 119, 0.11);
+
+  --accent-hazard: #B42318;
+  --accent-hazard-border: #C43227;
+  --accent-hazard-soft: rgba(180, 35, 24, 0.07);
+  --accent-warn: #9A5A00;
+  --accent-warn-soft: rgba(154, 90, 0, 0.09);
+  --accent-ok: #136F48;
+  --accent-ok-soft: rgba(19, 111, 72, 0.09);
+
+  /* Textures */
+  --grid-dot-color: rgba(45, 52, 58, 0.038);
+  --grid-line-color: rgba(45, 52, 58, 0.025);
+  --hatch-color: rgba(180, 35, 24, 0.14);
+  --stipple-color: rgba(56, 72, 88, 0.18);
+  --shadow-micro: inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  --meter-track: #E5E0D5;
+}
+
+/* Dark Mode — Darkroom Bench */
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg-page: #0E1318;
+  --bg-surface: #151C24;
+  --bg-surface-alt: #1A232D;
+  --bg-elevated: #1D2733;
+  --bg-chip: rgba(29, 39, 51, 0.72);
+  --bg-drawer-backdrop: rgba(6, 9, 12, 0.66);
+
+  --border-rule: #25303C;
+  --border-strong: #374656;
+  --border-micro: rgba(255, 255, 255, 0.045);
+  --chip-border: rgba(148, 173, 196, 0.22);
+
+  --ink-primary: #E7EDF3;
+  --ink-secondary: #B1BDC9;
+  --ink-muted: #8493A3;
+  --ink-etched: #748596;
+
+  /* Phosphor-inspired accents strictly reserved for active bonds, ΔEN meters & hazards */
+  --accent-bond: #38E8B5;
+  --accent-bond-soft: rgba(56, 232, 181, 0.12);
+  --accent-bond-glow: 0 0 12px rgba(56, 232, 181, 0.28);
+  --accent-ionic: #5AC8FA;
+  --accent-ionic-soft: rgba(90, 200, 250, 0.12);
+  --accent-covalent: #38E8B5;
+  --accent-covalent-soft: rgba(56, 232, 181, 0.12);
+  --accent-metallic: #E5C062;
+  --accent-metallic-soft: rgba(229, 192, 98, 0.12);
+  --accent-acidbase: #B794F6;
+  --accent-acidbase-soft: rgba(183, 148, 246, 0.13);
+  --accent-redox: #FF9F43;
+  --accent-redox-soft: rgba(255, 159, 67, 0.13);
+  --accent-ppt: #94B0CC;
+  --accent-ppt-soft: rgba(148, 176, 204, 0.13);
+  --accent-inert: #8392A2;
+  --accent-inert-soft: rgba(131, 146, 162, 0.12);
+
+  --accent-hazard: #FF6B6B;
+  --accent-hazard-border: rgba(255, 107, 107, 0.65);
+  --accent-hazard-soft: rgba(255, 107, 107, 0.11);
+  --accent-warn: #FFB020;
+  --accent-warn-soft: rgba(255, 176, 32, 0.12);
+  --accent-ok: #46D896;
+  --accent-ok-soft: rgba(70, 216, 150, 0.12);
+
+  --hatch-color: rgba(255, 107, 107, 0.16);
+  --stipple-color: rgba(148, 176, 204, 0.22);
+  --shadow-micro: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  --meter-track: #0B0F14;
+}
